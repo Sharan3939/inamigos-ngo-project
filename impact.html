@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Impact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f7f6;
+}
+
+nav{
+background:#111;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h1{
+color:white;
+font-size:28px;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+
+height:40vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://picsum.photos/id/1050/1600/900');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+color:white;
+text-align:center;
+}
+
+.hero h2{
+font-size:60px;
+}
+
+.impact-section{
+padding:80px 8%;
+}
+
+.impact-title{
+text-align:center;
+font-size:50px;
+margin-bottom:60px;
+}
+
+.impact-container{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.impact-card{
+background:white;
+padding:50px 30px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.impact-card:hover{
+transform:translateY(-10px);
+}
+
+.impact-card h3{
+font-size:50px;
+color:#00b36b;
+margin-bottom:20px;
+}
+
+.impact-card p{
+font-size:20px;
+line-height:1.8;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+@media(max-width:900px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>InAmigos</h1>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="impact.html">Impact</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="join.html">Join</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h2>Our Social Impact</h2>
+
+</section>
+
+<section class="impact-section">
+
+<h2 class="impact-title">
+Changing Lives Every Day
+</h2>
+
+<div class="impact-container">
+
+<div class="impact-card">
+
+<h3>50,000+</h3>
+
+<p>
+Meals Distributed To Underprivileged Communities
+</p>
+
+</div>
+
+<div class="impact-card">
+
+<h3>20,000+</h3>
+
+<p>
+Trees Planted Through Environmental Campaigns
+</p>
+
+</div>
+
+<div class="impact-card">
+
+<h3>30,000+</h3>
+
+<p>
+Volunteers Participated In Social Initiatives
+</p>
+
+</div>
+
+<div class="impact-card">
+
+<h3>15,000+</h3>
+
+<p>
+Children Supported Through Education Programs
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+InAmigos Foundation Impact
+</p>
+
+</footer>
+
+</body>
+
+</html>

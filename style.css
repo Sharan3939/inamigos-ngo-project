@@ -1,0 +1,112 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f4f4f4;
+  color:#333;
+}
+
+header{
+  background:#2e8b57;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+header h1{
+  font-size:50px;
+}
+
+header p{
+  margin:20px 0;
+  font-size:20px;
+}
+
+header a{
+  background:white;
+  color:#2e8b57;
+  padding:12px 25px;
+  text-decoration:none;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+section{
+  padding:60px 20px;
+}
+
+.about{
+  text-align:center;
+}
+
+.projects{
+  text-align:center;
+}
+
+.projects h2{
+  margin-bottom:40px;
+}
+
+.card{
+  background:white;
+  width:300px;
+  display:inline-block;
+  margin:15px;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card h3{
+  margin:15px 0;
+}
+
+.card p{
+  padding:0 15px 20px;
+}
+
+.impact{
+  background:white;
+  text-align:center;
+}
+
+.impact ul{
+  list-style:none;
+  margin-top:20px;
+}
+
+.impact li{
+  margin:10px 0;
+}
+
+.cta{
+  background:#2e8b57;
+  color:white;
+  text-align:center;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:5px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:20px;
+}

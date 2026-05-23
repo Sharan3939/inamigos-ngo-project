@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Projects</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f7f6;
+}
+
+nav{
+background:#111;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h1{
+color:white;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+.title{
+text-align:center;
+padding:60px 20px;
+font-size:50px;
+}
+
+.projects{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+padding:50px 8%;
+
+}
+
+.card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.content{
+padding:25px;
+}
+
+.content h3{
+margin-bottom:15px;
+font-size:28px;
+}
+
+.content p{
+line-height:1.9;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>InAmigos</h1>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="impact.html">Impact</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="join.html">Join</a></li>
+
+</ul>
+
+</nav>
+
+<h2 class="title">
+Our Projects
+</h2>
+
+<section class="projects">
+
+<div class="card">
+
+<img src="https://picsum.photos/id/1040/600/400">
+
+<div class="content">
+
+<h3>Project SEVA</h3>
+
+<p>
+Supporting underprivileged communities through food distribution drives, clothing donations, and social welfare activities across India.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://picsum.photos/id/1027/600/400">
+
+<div class="content">
+
+<h3>BachpanShala</h3>
+
+<p>
+Providing educational opportunities, learning resources, mentorship, and awareness programs for children in need.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://picsum.photos/id/1062/600/400">
+
+<div class="content">
+
+<h3>Project Udaan</h3>
+
+<p>
+Empowering women through skill development, awareness campaigns, leadership training, and career support initiatives.
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://picsum.photos/id/1050/600/400">
+
+<div class="content">
+
+<h3>Project Prakriti</h3>
+
+<p>
+Promoting environmental sustainability through tree plantation drives, clean environment campaigns, and awareness programs.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+InAmigos Foundation Projects
+</p>
+
+</footer>
+
+</body>
+</html>
