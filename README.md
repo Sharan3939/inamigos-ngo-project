@@ -37,4 +37,4 @@ InAmigos Foundation is a social organization working towards:
 
 ---
 
-## 📂 Project Structure
+
